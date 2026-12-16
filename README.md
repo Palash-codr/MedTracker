@@ -71,6 +71,6 @@ Always follow the medication instructions provided by your healthcare profession
 
 ## 👨‍💻 Authors
 
-- **Palash Mahawar** — [GitHub Profile](https://github.com/Palash-codr)
-- **Akhil Bitra** — [GitHub Profile](https://github.com/akhilbitra100)
-- **Sameer Khan** — 
+- **Palash Mahawar** - [GitHub Profile](https://github.com/Palash-codr)
+- **Akhil Bitra** - [GitHub Profile](https://github.com/akhilbitra100)
+- **Sameer Khan** - 
