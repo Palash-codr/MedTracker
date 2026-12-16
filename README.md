@@ -80,5 +80,7 @@ MedTracker is intended to help organize medication schedules. It does not replac
 ## 👨‍💻 Author
 
 **Palash Mahawar**
-
+**AKHIL BITRA**
+**Sameer Khan**
 [GitHub Profile](https://github.com/Palash-codr)
+[GitHub Profile](https://github.com/akhilbitra100)
