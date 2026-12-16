@@ -1,87 +1,76 @@
 # 💊 MedTracker — Android Medication Reminder App
 
-MedTracker is an Android application designed to help users manage their medication schedules, receive timely reminders, and track their medication adherence.
+MedTracker is an Android application designed to help users manage their medication schedules, receive timely reminders, and track medication adherence.
 
-The app combines scheduled notifications, voice alerts, prescription scanning, and medicine tracking in one place.
+The app combines scheduled notifications, voice alerts, prescription scanning, and medicine tracking into one convenient platform.
 
 ## ✨ Features
 
-- 💊 **Medicine Management** — Add and manage medicines and their details.
+- 💊 **Medicine Management** — Add, view, and manage medicines and their details.
 - 📸 **Prescription Scanning** — Capture or upload prescriptions for AI-assisted information extraction.
-- ⏰ **Custom Reminders** — Configure reminder times for individual medicines.
-- 🔊 **Voice Alerts** — Hear spoken medicine reminders.
-- ⏳ **Snooze Reminders** — Snooze an alert when needed.
+- ⏰ **Custom Reminders** — Configure personalized reminder times for individual medicines.
+- 🔊 **Voice Alerts** — Receive spoken medication reminders.
+- ⏳ **Snooze Reminders** — Snooze reminders when needed.
 - ✅ **Dose Tracking** — Mark doses as Taken or Skipped, with Undo support.
-- 🔄 **Refill Alerts** — Track medicine quantities and refill needs.
-- 📊 **Adherence History** — Review medication activity over time.
-- 🌐 **Multilingual Support** — English, Hindi, and Telugu, where implemented.
-- 🤖 **AI-Powered Assistance** — Gemini API integration for supported features.
+- 🔄 **Refill Alerts** — Monitor medicine quantities and receive refill alerts.
+- 📊 **Adherence History** — Review medication activity and adherence over time.
+- 🌐 **Multilingual Support** — English, Hindi, and Telugu (where implemented).
+- 🤖 **AI-Powered Assistance** — Gemini API integration for supported AI features.
 
 ## 📱 App Screenshots
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="screenshots/home.jpeg" width="180" alt="Home Screen">
-      <br><b>Home</b>
-    </td>
-    <td align="center">
-      <img src="screenshots/Add_prescription.jpeg" width="180" alt="Add Prescription">
-      <br><b>Add Prescription</b>
-    </td>
-    <td align="center">
-      <img src="screenshots/Medicine.jpeg" width="180" alt="Medicine Management">
-      <br><b>Medicines</b>
-    </td>
-    <td align="center">
-      <img src="screenshots/Med_info.jpeg" width="180" alt="Medicine Information">
-      <br><b>Medicine Info</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="screenshots/History.jpeg" width="180" alt="Medication History">
-      <br><b>History</b>
-    </td>
-  </tr>
-</table>
+| Home | Add Prescription | Medicines |
+|:---:|:---:|:---:|
+| ![Home Screen](screenshots/home.jpeg) | ![Add Prescription](screenshots/Add_prescription.jpeg) | ![Medicine Management](screenshots/Medicine.jpeg) |
+
+| Medicine Information | Medication History |
+|:---:|:---:|
+| ![Medicine Information](screenshots/Med_info.jpeg) | ![Medication History](screenshots/History.jpeg) |
+
 ## 🛠️ Tech Stack
 
-- Kotlin
-- Android SDK
-- Jetpack Compose
-- Material 3
-- Android Notifications
-- Android TextToSpeech
-- Gemini API
+- **Language:** Kotlin
+- **Platform:** Android SDK
+- **UI Framework:** Jetpack Compose
+- **Design System:** Material 3
+- **Notifications:** Android Notifications
+- **Voice Alerts:** Android TextToSpeech
+- **AI Integration:** Google Gemini API
 
 ## 🏗️ Project Status
 
-MedTracker is a personal Android development project. Features and compatibility should be verified on supported Android devices.
+MedTracker is a personal Android development project. Features and device compatibility may vary depending on the Android version and device configuration.
 
 ## 🚀 Getting Started
 
-1. Clone this repository.
+Follow these steps to run the project locally:
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/Palash-codr/MedTracker.git
+   ```
+
 2. Open the project in Android Studio.
 3. Allow Gradle to sync and download the required dependencies.
-4. Configure any required API credentials securely.
+4. Configure the required API credentials securely.
 5. Run the application on a compatible Android device or emulator.
 
 ## 🔐 Security
 
-- Never commit API keys, passwords, signing keys, or other secrets.
+- Never commit API keys, passwords, signing keys, or other sensitive credentials.
 - Use a secure backend to protect Gemini API credentials in a production deployment.
-- Prescription details extracted by AI should be reviewed for accuracy.
+- Review AI-extracted prescription information for accuracy before relying on it.
+- Handle prescription and medication information responsibly to protect user privacy.
 
 ## ⚕️ Disclaimer
 
-MedTracker is intended to help organize medication schedules. It does not replace professional medical advice or instructions from a qualified healthcare professional.
+MedTracker is intended to help users organize their medication schedules and track adherence. It does not replace professional medical advice, diagnosis, or instructions from a qualified healthcare professional.
 
-## 👨‍💻 Author
+Always follow the medication instructions provided by your healthcare professional.
 
-**Palash Mahawar**
-**AKHIL BITRA**
-[GitHub Profile](https://github.com/akhilbitra100)
-**Sameer Khan**
-[GitHub Profile](https://github.com/Palash-codr)
+## 👨‍💻 Authors
 
+- **Palash Mahawar** - [GitHub Profile](https://github.com/Palash-codr)
+- **Akhil Bitra** - [GitHub Profile](https://github.com/akhilbitra100)
+- **Sameer Khan** - 
